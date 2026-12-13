@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiz | Blender Basics</title><meta name="description" content="Test your Blender and 3D animation knowledge with a 10-question quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap"></noscript><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="bar"><a class="logo" href="index.html"><i></i>Blender Basics</a><button id="menu" class="ghost" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="tutorial1.html">Interface</a><a href="tutorial2.html">Modeling</a><a href="tutorial3.html">Animation</a><a href="gallery.html">Gallery</a><a href="quiz.html" aria-current="page">Quiz</a><a href="about.html">About</a></nav><button id="theme" class="ghost" aria-pressed="false">Dark</button></div></header>
+<main id="main"><h1>3D Animation Knowledge Quiz</h1><p>10 questions on all three tutorials. The order changes every time you play, and you'll see a review of your answers at the end.</p><p id="qn" aria-live="polite"></p><div class="card" id="quiz"></div>
+<div class="card" id="res" hidden><h2 id="score"></h2><p id="msg"></p><button id="again">Restart quiz</button></div>
+<section class="card" id="cert" aria-labelledby="ch"><h2 id="ch">🏅 Your certificate</h2>
+<p id="certLock">Finish all three tutorials and score at least 7 out of 10 in this quiz to unlock a certificate you can download or print. Your progress is saved in this browser.</p>
+<ul class="checks" id="certChecks"></ul>
+<form id="certForm" novalidate><div id="certMake" hidden><p>Well done, you've earned it! Type your name as it should appear on the certificate. It stays on your device.</p>
+<label class="lbl" for="certName">Your name</label><div class="cert-row"><input id="certName" maxlength="40" autocomplete="name" required><button type="submit">Create certificate</button></div><p class="bad-ink" id="certMsg" role="alert"></p></div></form>
+<figure id="certOut" hidden><canvas id="certCv" width="1600" height="1131" role="img" aria-label="Certificate"></canvas>
+<div class="cert-row"><a class="btn" id="certDl" download="blender-basics-certificate.png" href="#">⬇ Download image</a><button type="button" class="ghost" id="certPrint">🖨 Print or save as PDF</button></div></figure></section>
+<footer>IM22103 Multimedia Web Programming Group Project &middot; Group: PelajarIT<br><a href="about.html#refs">References and credits</a></footer>
+<script>
+/* q: question, o: options, a: index of the correct option, e: explanation, t: tutorial that teaches it */
+const QUIZ=[
+{q:"Which editor lists every object in your scene?",o:["Outliner","Timeline","Properties","Graph Editor"],a:0,e:"The Outliner (top right) lists every object; Properties holds their settings.",t:1},
+{q:"With an object selected in Object Mode, which key moves it?",o:["G","M","R","S"],a:0,e:"G (grab) moves, R rotates and S scales.",t:1},
+{q:"After pressing R to rotate, what does pressing Z do?",o:["Locks the rotation to the Z axis","Undoes the rotation","Zooms the view","Resets the object"],a:0,e:"Typing X, Y or Z right after G, R or S locks the change to that axis.",t:1},
+{q:"Which shortcut opens the Add menu to create a new object?",o:["Shift + A","Ctrl + N","Alt + A","Shift + D"],a:0,e:"Shift + A opens the Add menu (Shift + D duplicates).",t:2},
+{q:"Which key switches between Object Mode and Edit Mode?",o:["Tab","Esc","Space","Enter"],a:0,e:"Tab toggles between Object Mode and Edit Mode.",t:2},
+{q:"In Edit Mode, what does Ctrl + B do to the selected edges?",o:["Bevels (rounds) them","Bridges them","Deletes them","Hides them"],a:0,e:"Ctrl + B bevels, turning a sharp edge into a rounded one.",t:2},
+{q:"What does the Subdivision Surface modifier do?",o:["Smooths the mesh by adding more faces","Splits the object in two","Adds a texture","Removes hidden faces"],a:0,e:"It subdivides each face so the shape looks smooth and organic.",t:2},
+{q:"With the mouse over the 3D Viewport, what does pressing I do?",o:["Inserts a keyframe","Imports a file","Inverts the selection","Opens the Info panel"],a:0,e:"I inserts a keyframe that records the object's position, rotation and scale at the current frame.",t:3},
+{q:"Which editor do you use to make motion ease in and out?",o:["Graph Editor","Outliner","Shader Editor","Text Editor"],a:0,e:"The Graph Editor shows animation curves; shaping them controls how motion speeds up and slows down.",t:3},
+{q:"Which shortcut renders the whole animation as a video?",o:["Ctrl + F12","F12","Ctrl + S","Shift + F12"],a:0,e:"F12 renders a single still image; Ctrl + F12 renders every frame of the animation.",t:3}
+];
+</script><script src="app.js"></script><script src="lab.js"></script></body></html>
